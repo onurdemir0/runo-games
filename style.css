@@ -25,3 +25,4 @@ p, li { color: var(--muted); }
 .nav { font-size: 15px; margin-bottom: 24px; }
 .lang { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }
 footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
+.logo { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 0 8px; }
